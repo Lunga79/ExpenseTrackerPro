@@ -1,0 +1,84 @@
+================================================================================
+END-USER LICENSE AGREEMENT (EULA), TERMS OF SERVICE, AND ABSOLUTE LIABILITY WAIVER
+================================================================================
+DEVELOPER / LICENSOR: Lunga Motsa
+SOFTWARE PRODUCT: Expense Tracker (including all source code, binaries, layout configurations, databases, and documentation)
+
+IMPORTANT: READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
+
+BY SELECTING THE "I ACCEPT THE AGREEMENT" CHECKBOX, AND/OR PROCEEDING WITH THE
+INSTALLATION, DEPLOYMENT, OR USE OF THIS SOFTWARE, YOU (THE "USER" OR "LICENSEE")
+UNCONDITIONALLY AGREE TO BE BOUND BY EACH AND EVERY TERM, CONDITION, RESTRICTION,
+AND DISCLAIMER CONTAINED WITHIN THIS LEGALLY BINDING CONTRACT.
+
+IF YOU DO NOT AGREE TO EVERY TERM OF THIS AGREEMENT, YOU ARE STRICTLY PROHIBITED
+FROM INSTALLING OR USING THE SOFTWARE, AND YOU MUST IMMEDIATELY TERMINATE THE
+INSTALLATION PROCESS AND DESTROY ALL COPIES OF THE SOFTWARE IN YOUR POSSESSION.
+
+--------------------------------------------------------------------------------
+1. PURPOSE OF THE APPLICATION AND INTENDED USE
+--------------------------------------------------------------------------------
+Expense Tracker is a private, lightweight, localized offline educational tool and personal financial management utility designed for basic informational tracking.
+
+The software acts strictly as a localized interface to log transactions, compute simple arithmetic balances, and display experimental automated insights. The software is NOT financial, legal, investment, or tax advice. It is not designed or certified for high-risk corporate, commercial, tax compliance, or enterprise accounting workloads.
+
+--------------------------------------------------------------------------------
+2. TECHNICAL FEATURES AND LIMITATIONS
+--------------------------------------------------------------------------------
+The User acknowledges and agrees that the Software contains the following features, which operate strictly on the User’s local machine without runtime cloud guarantees:
+- Live Dashboard UI: Local calculations of inputted User Budget, Amount Spent, and Balance variables.
+- Data Record Management (CRUD): Interfaces permitting the local creating, reading, updating, and deleting of SQLite database data strings.
+- Scrollable Expense History Log: A basic scroll window pulling locally cached relational database records.
+- Automated Expense Prediction / Analytics: Simple, rule-based algorithmic interpretations of localized user spend constraints.
+- Data Sheet Exportation: Native file compilation to export structural tables to standard third-party formats (Microsoft Excel).
+
+The User explicitly acknowledges that software is inherently subject to bugs, glitches, and data parsing exceptions, and that the User accepts this reality entirely upon installation.
+
+--------------------------------------------------------------------------------
+3. TOTAL ABSOLUTE DISCLAIMER OF WARRANTIES ("AS-IS" & "AS-AVAILABLE")
+--------------------------------------------------------------------------------
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE JURISDICTIONAL LAW, THE DEVELOPER, LUNGA MOTSA, PROVIDES THE SOFTWARE PRODUCT AND ALL ACCOMPANYING ARTIFACTS STRICTLY ON AN "AS IS" AND "AS AVAILABLE" BASIS, WITH ALL FAULTS, BUGS, AND IMPERFECTIONS.
+
+LUNGA MOTSA HEREBY DISCLAIMS ALL WARRANTIES, REPRESENTATIONS, AND CONDITIONS, WHETHER EXPRESS, IMPLIED, STATUTORY, OR ORAL. THIS INCLUDES, BUT IS NOT LIMITED TO, ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SYSTEM INTEGRATION, NON-INFRINGEMENT, TITLE, ACCURACY, WORKMANLIKE EFFORT, RELIABILITY, SECURITY, OR FREEDOM FROM VIRUSES, BUG EXCEPTIONS, OR MALICIOUS PACKAGES INADVERTENTLY INJECTED BY THIRD-PARTY PYTHON INTERPRETATION BUNDLERS.
+
+THE ENTIRE RISK AS TO THE QUALITY, HEALTH, OPERATION, SECURITY, PERFORMANCE, AND USE OF THE SOFTWARE REMAINS EXCLUSIVELY WITH THE USER.
+
+--------------------------------------------------------------------------------
+4. TOTAL AND IRREVOCABLE LIMITATION OF LIABILITY
+--------------------------------------------------------------------------------
+UNDER NO LEGAL, EQUITABLE, OR CRIMINAL THEORY (WHETHER IN CONTRACT, TORT, STRICT LIABILITY, NEGLIGENCE, PRODUCT LIABILITY, INDEMNITY, BREACH OF STATUTORY DUTY, MALFEASANCE, OR OTHERWISE) SHALL THE DEVELOPER, LUNGA MOTSA, BE HELD LIABLE FOR ANY COMPENSATORY, DIRECT, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES ARISING OUT OF, OR IN CONNECTION WITH, THE INSTALLATION, COMPILATION, RUNTIME EXECUTION, OR MISUSE OF THIS SOFTWARE.
+
+THIS COMPREHENSIVE CARVEOUT OF LIABILITY INCLUDES, BUT IS NOT ENTIRELY LIMITED TO:
+- ANY COMPUTER SYSTEM SYSTEM CRASHES, OPERATING SYSTEM CORRUPTIONS, BLUE-SCREEN-OF-DEATH (BSOD) EVENTS, REGISTRY FAILURES, OR HARDWARE BURNOUT OCCURRING ON THE USER'S MACHINE.
+- ANY PHYSICAL LOSS OF DATA, SQLite DATABASE FILE CORRUPTION, EXCEL EXPORT FAILURE, FINANCIAL INFORMATION DELETION, OR OPERATIONAL RECORD ERASE.
+- ANY LOSS OF PROFIT, LOSS OF SAVINGS, WRONGFUL ARITHMETIC BUDGET DISPLAY OVERRUNS, OR UNANTICIPATED PENALTIES INCURRED DUE TO RELIANCE ON APP METRICS.
+- INTERRUPTIONS OF COMPUTER PROCESSES, SECURITY BREACHES, LOCALIZED ACCESS DENIED (PERMISSION ERROR 5), OR MISCONFIGURATIONS TIED TO THIRD-PARTY FRAMEWORKS (KIVY, PYINSTALLER, WINDOWS APPDATA ENVIRONMENT LABELS).
+
+THIS EXCLUSION SHALL APPLY EVEN IF LUNGA MOTSA HAS BEEN ADVISED, WARNED, OR SHOULD HAVE KNOWN OF THE POSSIBILITY OF SUCH DAMAGES, DAMAGE FAULTS, OR CLAIMS, AND REGARDLESS OF WHETHER ANY REMEDY PROVABLE FAILS OF ITS ESSENTIAL LAID DOWN PURPOSE.
+
+--------------------------------------------------------------------------------
+5. HOLD HARMLESS AND COMPLETE INDEMNIFICATION CLAUSE
+--------------------------------------------------------------------------------
+THE USER AGREES TO INDEMNIFY, DEFEND, HOLD HARMLESS, AND EXONERATE THE DEVELOPER, LUNGA MOTSA, FROM ANY AND ALL DEMANDS, CLAIMS, SUITS, LIABILITY LOSSES, DAMAGE SETTLEMENTS, LAWYER FEES, LEGAL FEES, AND EXPENSES BROUGHT FORTH BY THE USER, USER ASSOCIATES, OR ANY THIRD PARTY RESULTING DIRECTLY OR INDIRECTLY FROM THE USER'S INSTALLATION, OPERATIONS, OR MISUSE OF THE SOFTWARE PRODUCT.
+
+THE USER EXPRESSLY COVENANTS NOT TO SUE, NOR ARRANGE CRIMINAL, CIVIL, ACCUSATORY, OR CIVIL PROCEEDINGS IN ANY COURT OF LAW AGAINST LUNGA MOTSA RELATING TO ANY ACTIONS OR FAULTS STEMMING FROM THIS CODE INTERFACE.
+
+--------------------------------------------------------------------------------
+6. STATUTORY ACKNOWLEDGMENT AND CRIMINAL LIABILITY PROTECTION
+--------------------------------------------------------------------------------
+The User acknowledges that this Software is distributed purely as an independent personal utility project. The software contains no functional malicious backdoors, ransomware, logic bombs, spyware, or data collection mechanisms.
+
+Because the compilation and deployment processes rely heavily on standard community third-party frameworks (Python runtime environments, PyInstaller executables, Inno Setup packing configurations), the User agrees that any anti-virus heuristic flags, operational execution crashes, permission blocks, or system disruptions are entirely outside the control of Lunga Motsa.
+
+The User affirms that the decision to execute this non-certified application is an act of free will, and the User explicitly agrees to absorb 100% of all legal, digital, operational, and physical consequences.
+
+--------------------------------------------------------------------------------
+7. GOVERNING LAW AND SEVERABILITY
+--------------------------------------------------------------------------------
+This Agreement constitutes the entire contract between the User and Lunga Motsa regarding the Software Product and supersedes all prior communications. If any specific clause, line, or provision within this Agreement is determined by a court of competent jurisdiction to be legally invalid, unenforceable, or illegal under relevant local consumer laws, that specific provision shall be severed, and all remaining clauses of this Agreement shall remain in absolute full force and effect.
+
+================================================================================
+BY CLICKING "I ACCEPT THE AGREEMENT" BELOW, YOU EXPRESSLY CERTIFY THAT YOU ARE OF
+LEGAL AGE, HAVE READ THIS TEXT IN ITS ENTIRETY, UNDERSTAND ITS UNCONDITIONAL PROTECTION
+OF THE DEVELOPER, AND AGREE TO ASSUME ALL RISKS TETHERED TO RUNNING THIS COMPUTER APPARATUS.
+================================================================================
